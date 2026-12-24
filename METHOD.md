@@ -19,3 +19,8 @@ Run python build_catalog.py to reproduce the initial machine-readable index from
 ## 24 December living increment
 
 The dated gexi BH-011–015 statements are linked to the research repository rather than the V0.1.3 DOI. The bounded atlas evaluates the new index-20 threshold at selected field orders 31–100 and records BH(58,10). The full q=5 screen is imported from DEC24_FINITE_SCREEN.csv: 3,821 exclusions and 55 not-determined entries. These 55 entries are not assigned open-recent status. The recorded reason and classical-overlap flag are preserved; the original full certificates/manuscripts are not republished.
+
+
+## 25 December increment
+
+The generator appends selected explicit BH/GH existence pairs, tests existing BH rows against BH-019–024, and adds their square-free instances at order at most 100. Existing source evidence is preserved and any conflict stops generation. BH-025–028 are structural records only; they do not change existence status. The historical Dec 24 screen remains unchanged. Source: https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/RESEARCH_UPDATE_2026-12-25.md

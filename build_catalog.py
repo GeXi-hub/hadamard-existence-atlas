@@ -155,6 +155,55 @@ for r0 in csv.DictReader((P/'DEC24_FINITE_SCREEN.csv').open()):
  note=(f'Complete q=5 multiplicity/determinant screening; p={p}, s={s}; passes necessary tests only, not a witness of existence or a certified global open problem.' if status=='not-reviewed' else f'Complete q=5 screen: p={p}, s={s}, exclusion reason {r0["reason"]}; classical ordinary determinant overlap: {r0["classical_ordinary_determinant_overlap"]}.')
  r=add('BH',n,k,status,'BH-015 finite screen: '+r0['reason'],'GEXI-BH-DEC24',note)
  r['research_record']='BH-015: live 24 Dec increment; not an independent novelty count'
+# Dec 25 dated evidence, no change to frozen archive.
+S['GEXI-BH-DEC25']=('gexi, 25 Dec 2026 living increment BH-016–028','https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/RESEARCH_UPDATE_2026-12-25.md')
+def research_point(kind,n,k,status,id,note):
+ r=row(kind,n,k)
+ old=r['status']
+ if old in ('exists','nonexistence') and old!=status:raise ValueError((r,id))
+ if old not in ('exists','nonexistence'):
+  r=add(kind,n,k,status,'Dated research result '+id,'GEXI-BH-DEC25',note)
+ # Retain older source and append the additional theorem locator where applicable.
+ if not r['research_record']:r['research_record']=id
+ elif id not in r['research_record']:r['research_record']+='; '+id
+ return old
+for h,fields,threshold,id in [(28,[383, 431, 443, 463, 467, 487, 491, 499, 523, 547, 563, 571, 587, 599, 607, 619],631,'BH-016'),(36,[9871, 9907, 9923],9967,'BH-017')]:
+ for q in fields+[threshold]:
+  for kind in ('GH','BH'):
+   research_point(kind,h*q,q,'exists',id,'Explicit finite certificate; '+('prime additive-character image' if kind=='BH' else 'balanced field differences')+'; scope-limited priority candidate.')
+def exclusion(n,k):
+ f=primes(k)
+ if len(f)!=2:return ''
+ q,p=f
+ if q<5 or n<=p or (n-p)%q:return ''
+ s=(n-p)//q
+ if s<1:return ''
+ b=0;t=k
+ while t%q==0:b+=1;t//=q
+ if n==27 and p==7 and q==5:return 'BH-023'
+ if n==36 and p==11 and q==5:return 'BH-024'
+ if s<=3:return 'BH-020'
+ if s in (4,5) and b==1:return 'BH-021'
+ if q==7 and s in (7,8) and k==p*q:return 'BH-022'
+ if q>=3*s*s+5*s+6 or p>=2*s**3+10*s*s+8*s+1 or (q>=4*s+10 and p>=2*(3*s*s+3*s+1)):return 'BH-019'
+ return ''
+# Update any currently indexed parameter resolved by these rules.
+for kind,n,k in list(rec):
+ if kind=='BH':
+  id=exclusion(n,k)
+  if id:research_point(kind,n,k,'nonexistence',id,'Nonexistence follows from the specified dated research theorem; prior published overlap is retained.')
+# Selected small order pairs in the requested general families, with no arbitrary expansion of high powers.
+for p in range(7,101):
+ if not prime(p):continue
+ for q in range(5,p):
+  if not prime(q):continue
+  for s in range(1,(100-p)//q+1):
+   n=p+s*q;k=p*q;id=exclusion(n,k)
+   if id:research_point('BH',n,k,'nonexistence',id,'Square-free phase instance of a dated general or small-order nonexistence theorem.')
+# Distinct high-exponent examples, recorded as exact instances, not independent theorem counts.
+for n,k,id in [(27,35,'BH-023'),(36,55,'BH-024'),(32,35,'BH-021'),(68,143,'BH-021')]:
+ research_point('BH',n,k,'nonexistence',id,'Exact instance; see the broader theorem and phase scope.')
+
 out=sorted(rec.values(),key=lambda r:(r['kind'],r['order'],r['parameter']))
 assert all(r['source'] in S for r in out if r['status']!='not-reviewed')
 assert all(r['order']%r['parameter']==0 for r in out if r['kind']=='GH' and r['status']=='exists')
@@ -167,7 +216,7 @@ assert row('BH',16,15)['status']=='nonexistence'
 assert row('BH',12,4)['status']=='exists'
 with (P/'catalog.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=out[0].keys());w.writeheader();w.writerows(out)
-(P/'catalog.json').write_text(json.dumps({'last_checked':'2026-12-24','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
+(P/'catalog.json').write_text(json.dumps({'last_checked':'2026-12-25','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
 from collections import Counter
 print('Total rows',len(out),Counter(r['status'] for r in out));print('BH grid',Counter(r['status'] for r in out if r['kind']=='BH' and r['order']<=150 and r['parameter']<=17));print('GH historical grid',Counter(r['status'] for r in out if r['kind']=='GH' and r['order']<=100))
 print('Recent BH source open:',[(r['order'],r['parameter']) for r in out if r['kind']=='BH' and r['status']=='open-recent'])

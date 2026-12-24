@@ -10,18 +10,8 @@ A living reference for Butson Hadamard matrices BH(n,k) and generalized Hadamard
 - [Butson/GH research archive](https://github.com/GeXi-hub/butson-hadamard-existence-survey) · [v0.1.3 DOI](https://doi.org/10.5281/zenodo.25599331)
 - [Complex Hadamard/MUB research archive](https://github.com/GeXi-hub/complex-hadamard-matrix-results) · [v0.1.3 DOI](https://doi.org/10.5281/zenodo.25599387)
 
-## Status and live snapshot
-
-| Status (24 December) | Records |
-|---|---:|
-| Existence evidence | 1,159 |
-| Nonexistence evidence | 5,125 |
-| Recent source-marked open | 6 |
-| Historical source-marked open | 82 |
-| Not reviewed / not determined | 598 |
-| **Total** | **6,970** |
-
-The 55 finite-screen survivors are included in not determined, not in source-marked open. The atlas is a living index, and these totals do not count original theorems.
+## 25 December living increment
+[13 new or strengthened result groups](DEC25_RESULTS.csv) · [Statements and proof verification notes](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/RESEARCH_UPDATE_2026-12-25.md). Nine primary statements and four conditional structural records are kept separate. The finite catalogue contains the 19 smaller field witnesses and threshold endpoints, and square-free small-order instances of the new nonexistence statements. Counts are catalogue records, not independent new theorems. No new DOI.
 
 ## 24 December living increment
 
