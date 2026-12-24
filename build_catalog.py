@@ -139,12 +139,30 @@ for n in range(2,151):
   if r['status']=='nonexistence':
    for d in range(2,k):
     if k%d==0:add('BH',n,d,'nonexistence','Phase restriction from '+r['id'],r['source'],'A smaller phase alphabet is contained in the larger alphabet.')
+# Dated living research increment. Only result/status rows; immutable archive is unchanged.
+S['GEXI-BH-DEC24']=('gexi, 24 Dec 2026 living research increment, BH-011–015','https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/RESEARCH_UPDATE_2026-12-24.md')
+for q in range(31,101,2):
+ if not pp(q):continue
+ p=primes(q)[0];n=20*q
+ for kind,k in [('GH',q),('BH',p)]:
+  r=add(kind,n,k,'exists','Verified family / archived result record','GEXI-BH-DEC24','BH-011: odd prime power q>=31, uniform sufficient threshold. Finite field certificates privately replayed; not an optimal threshold or blanket novelty claim.')
+  r['research_record']='BH-011: uniform index-20 threshold (live 24 Dec increment); source overlap retained'
+r=add('BH',58,10,'exists','Exact finite difference-family construction','GEXI-BH-DEC24','BH-012: 1653 row pairs and 1653 column pairs checked exactly; bounded coverage search only.')
+r['research_record']='BH-012: live 24 Dec increment'
+for r0 in csv.DictReader((P/'DEC24_FINITE_SCREEN.csv').open()):
+ n,p,s,k=map(int,(r0['n'],r0['p'],r0['s'],r0['phase']))
+ status='nonexistence' if r0['status']=='nonexistence' else 'not-reviewed'
+ note=(f'Complete q=5 multiplicity/determinant screening; p={p}, s={s}; passes necessary tests only, not a witness of existence or a certified global open problem.' if status=='not-reviewed' else f'Complete q=5 screen: p={p}, s={s}, exclusion reason {r0["reason"]}; classical ordinary determinant overlap: {r0["classical_ordinary_determinant_overlap"]}.')
+ r=add('BH',n,k,status,'BH-015 finite screen: '+r0['reason'],'GEXI-BH-DEC24',note)
+ r['research_record']='BH-015: live 24 Dec increment; not an independent novelty count'
 out=sorted(rec.values(),key=lambda r:(r['kind'],r['order'],r['parameter']))
 assert all(r['source'] in S for r in out if r['status']!='not-reviewed')
 assert all(r['order']%r['parameter']==0 for r in out if r['kind']=='GH' and r['status']=='exists')
 assert [row('BH',n,k)['status'] for n,k in [(15,12),(17,12),(19,15),(40,5),(134,6)]]==['open-recent']*5
 assert row('GH',56,7)['status']=='exists'
 assert row('BH',106,6)['status']=='exists'
+assert row('BH',58,10)['status']=='exists'
+assert row('BH',37,35)['status']=='not-reviewed'
 assert row('BH',16,15)['status']=='nonexistence'
 assert row('BH',12,4)['status']=='exists'
 with (P/'catalog.csv').open('w',newline='') as f:

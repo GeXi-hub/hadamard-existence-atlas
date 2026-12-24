@@ -10,6 +10,10 @@ A living reference for Butson Hadamard matrices BH(n,k) and generalized Hadamard
 - [Butson/GH research archive](https://github.com/GeXi-hub/butson-hadamard-existence-survey) · [v0.1.3 DOI](https://doi.org/10.5281/zenodo.25599331)
 - [Complex Hadamard/MUB research archive](https://github.com/GeXi-hub/complex-hadamard-matrix-results) · [v0.1.3 DOI](https://doi.org/10.5281/zenodo.25599387)
 
+## 24 December living increment
+
+[Five additional result statements](DEC24_RESULTS.csv) · [3,876 finite screening statuses](DEC24_FINITE_SCREEN.csv) · [Research proof summary and scope](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/RESEARCH_UPDATE_2026-12-24.md). The index-20 sufficient threshold is now q≥31 for odd prime powers; BH(58,10) is verified; the general two-prime-phase bound and projected determinant obstruction are indexed. The finite screen excludes 3,821 pairs including classical overlap, and 55 pass necessary conditions only. No manuscript or certificate file was replaced.
+
 The atlas is distinct from the research archives and has no separate DOI. Historical open markers are not claims of global openness. Corrections welcome via Issues. Third-party source material retains its source rights; external matrices are linked rather than redistributed.
 
 ChatGPT assisted with organizing research records, drafting and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
