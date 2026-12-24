@@ -1,0 +1,27 @@
+order,index_in_GH,field_order,characteristic,result_ids,coverage_status
+12,4,3,3,BH-001,direct_classical_index4
+56,8,7,7,BH-001,direct_Kolpakov_index8
+132,12,11,11,BH-001;BH-002,no_direct_match_in_bounded_2026-12-24_search
+204,12,17,17,BH-002,no_direct_match_in_bounded_2026-12-24_search
+228,12,19,19,BH-002,no_direct_match_in_bounded_2026-12-24_search
+276,12,23,23,BH-002,no_direct_match_in_bounded_2026-12-24_search
+300,12,25,5,BH-002,outside_Kolpakov_Paley_scope; other_BH_constructions_not_fully_checked
+324,12,27,3,BH-002;BH-009,GH_and_BH_known_deduction_Dawson1985_group_quotient; own_construction_verified
+348,12,29,29,BH-002,no_direct_match_in_bounded_2026-12-24_search
+368,16,23,23,BH-003,headline_certificate; exact_parameter_literature_not_fully_checked
+372,12,31,31,BH-002,no_direct_match_in_bounded_2026-12-24_search
+380,20,19,19,BH-001,no_direct_match_in_bounded_2026-12-24_search
+444,12,37,37,BH-002,no_direct_match_in_bounded_2026-12-24_search
+492,12,41,41,BH-002,no_direct_match_in_bounded_2026-12-24_search
+516,12,43,43,BH-002,no_direct_match_in_bounded_2026-12-24_search
+552,24,23,23,BH-001,no_direct_match_in_bounded_2026-12-24_search
+588,12,49,7,BH-002,outside_Kolpakov_Paley_scope; other_BH_constructions_not_fully_checked
+756,28,27,3,BH-001,BH_tensor_implied; GH_no_direct_match
+992,32,31,31,BH-001,no_direct_match_in_bounded_2026-12-24_search
+1892,44,43,43,BH-001,no_direct_match_in_bounded_2026-12-24_search
+2272,32,71,71,BH-004,headline_certificate; exact_parameter_literature_not_fully_checked
+3580,20,179,179,BH-010,headline_certificate; exact_parameter_literature_not_fully_checked
+4820,20,241,241,BH-010,headline_certificate; exact_parameter_literature_not_fully_checked
+5620,20,281,281,BH-010,headline_certificate; exact_parameter_literature_not_fully_checked
+8420,20,421,421,BH-010,headline_certificate; exact_parameter_literature_not_fully_checked
+17344,64,271,271,BH-005,headline_certificate; exact_parameter_literature_not_fully_checked

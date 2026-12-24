@@ -1,0 +1,17 @@
+# Evidence method and limitations
+Initial snapshot: 24 December 2026. This is a bounded literature index, not a worldwide classification.
+
+- BH(n,k) means an n by n orthogonal complex matrix whose entries are k-th roots of unity. GH(n;EA(q)) uses the additive group of a field of prime-power order q; row differences must be balanced over all q elements. GH implies BH(n,p) for characteristic p; the reverse implication holds only for q=p prime.
+- Small BH baseline: Butson Home, updated 23 November 2026, orders 2–21 and phases 2–17. Its numerical classifications are reduced to positive, zero, or unknown status; matrix files and class counts are not mirrored. Blank entries are checked by the Lam–Leung necessary weight condition.
+- GH baseline: Lampio 2015, Table 3.1, all 239 pairs with order 2–100 and prime-power group order dividing n. Original E/N/? and method number retained. Factual parameters were checked against the full eligible domain.
+- Recent updates: Bruzda et al. (2026); Kolpakov v1 (indices 8 and 12); Schumer December 18; selected explicit quaternary matrices linked by Zaitsev; real Hadamard survey by Egan et al. Source status and date are not a proof audit.
+- The already-public gexi research archive v0.1.3, DOI 10.5281/zenodo.25599331, contributes 26 selected parameter records and ten main theorem records. Coverage labels are retained. No unpublished results are included.
+- Elementary deductions: orthogonality gives a vanishing sum (Lam–Leung weight obstruction); Fourier matrices use n-th roots; root alphabets are nested under phase divisibility; tensor products multiply orders at a common phase; group quotients preserve balanced GH differences; nontrivial characters give prime-phase BH. For prime k, the minimal polynomial of a primitive k-th root forces balanced multiplicities, giving the BH/GH equivalence. Nonexistence propagates to subalphabets, not to larger alphabets.
+- Direct facts and derived facts are distinguished by the basis column. Historical is the baseline marker even if a later result supersedes it. Research_record is the public archive's status, not a claim of originality.
+- Status: exists and nonexistence mean a source reports the result or a stated rule deduces it; open-recent means a specified recent source explicitly calls the case unknown; open-historical means a historical source listed the case open and this bounded pass has no resolution; not-reviewed means no conclusion. No missing row establishes nonexistence or openness.
+- The initial search covers specified sources, not all journals, preprints, private work or all families. Historical question marks must be checked individually before research. Model-restricted impossibility is not global nonexistence. Recent preprints may require independent proof review.
+
+## Maintenance
+Use stable IDs BH-n-k and GH-n-q. In an issue, provide the parameter, precise statement, source (with theorem/table number and version), and proof or certificate link. A new claimed result needs mathematical and bibliographic review; conflicting evidence must be resolved rather than overwritten. For archived research, link the original version DOI instead of replacing it. Do not copy third-party matrix data without permission.
+
+Run python build_catalog.py to reproduce the initial machine-readable index from the dated source status facts and rule implementation. This validates bookkeeping and arithmetic conditions, not the full external literature proofs.

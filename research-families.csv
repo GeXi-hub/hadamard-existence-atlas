@@ -1,0 +1,11 @@
+id,source,hypotheses,conclusion,coverage_status,proof
+BH-001,V5 2.2,"q odd prime power, q ≡ 3 mod 4; q=p^e","GH(q(q+1);EA(q)); BH(q(q+1),p)",partial_direct_and_implied; see audit/coverage-register.csv,proofs/family.tex
+BH-002,V5 2.4 + recovered BH12q 2026-12-17,"q ∈ {11,17,19,23,25,27,29,31,37,41,43,49}; q=p^e","GH(12q;EA(q)); BH(12q,p)",partial_known_GH_and_BH_deduction_q27; remaining finite candidates; see audit/coverage-register.csv,proofs/index12.tex
+BH-003,V5 6,q odd prime power ≥23; q=p^e,"GH(16q;EA(q)); BH(16q,p)",partial_method_and_large_range; see audit/coverage-register.csv,proofs/thresholds.tex
+BH-004,V5 6,q odd prime power ≥71; q=p^e,"GH(32q;EA(q)); BH(32q,p)",partial_method_and_large_range; see audit/coverage-register.csv,proofs/thresholds.tex
+BH-005,V5 6,q odd prime power ≥271; q=p^e,"GH(64q;EA(q)); BH(64q,p)",partial_method_and_large_range; see audit/coverage-register.csv,proofs/thresholds.tex
+BH-006,V5 7,"r≥3, n=2^r, h real Hadamard order, k=2nh; q odd prime power ≥max{(128nh²)² 2^(4n),32·3^(r−1)h·2^(n+n/r+k/(2r))}; q=p^e","GH(kq;EA(q)); BH(kq,p)",qualitative_known_effective_candidate; see audit/coverage-register.csv,proofs/asymptotic.tex
+BH-007,V5 7,"a fixed real Hadamard order; k=a2^m, m sufficiently large; q=p^e odd prime power; log2(q)≥k/(2log2 k)+C_a k log2log2(k)/(log2 k)^2 for some C_a>0","GH(kq;EA(q)); BH(kq,p)",qualitative_known_effective_candidate; see audit/coverage-register.csv,proofs/asymptotic.tex
+BH-008,V5 2.5,p=11 or prime p≥17,"BH(12p,p)",partial_direct; see audit/coverage-register.csv,proofs/index12.tex
+BH-009,V5 2.6 + recovered BH12q 2026-12-17,q odd prime power; q=11 or q≥17; q=p^e,"GH(12q;EA(q)); BH(12q,p)",partial_direct_and_known_deduction_q27; see audit/coverage-register.csv,proofs/index12.tex
+BH-010,BH20q_verify.py + reconstructed analytic proof,"q=p^e odd; q≡1 mod20 and q≥421, or q∈{179,241,281}","GH(20q;EA(q)); BH(20q,p)",known Paley method; finite certificates and improved range candidate; partial high-field overlap,proofs/index20.md

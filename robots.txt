@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gexi-hub.github.io/hadamard-existence-atlas/sitemap.xml

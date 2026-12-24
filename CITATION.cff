@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this living catalogue and the original source of any individual result."
+title: "Hadamard Existence Atlas: Butson and Generalized Hadamard Matrices"
+type: dataset
+authors:
+  - family-names: gexi
+    orcid: "https://orcid.org/0009-0009-3316-5622"
+version: "0.1.0"
+date-released: 2026-12-24
+repository-code: "https://github.com/GeXi-hub/hadamard-existence-atlas"
+url: "https://gexi-hub.github.io/hadamard-existence-atlas/"

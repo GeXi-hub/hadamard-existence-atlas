@@ -1,0 +1,155 @@
+"""Generate the bounded existence index from factual source entries and explicit rules.
+The data are reported evidence, not an exhaustive proof or priority certification."""
+import csv, json, math
+from pathlib import Path
+P=Path(__file__).parent
+def primes(x):
+ p=2; ans=[]
+ while p*p<=x:
+  if x%p==0:
+   ans.append(p)
+   while x%p==0:x//=p
+  p+=1
+ if x>1:ans.append(x)
+ return ans
+def pp(x):return len(primes(x))==1
+def prime(x):return primes(x)==[x]
+def weight(n,k):
+ a=[True]+[False]*n
+ for i in range(1,n+1):a[i]=any(i>=p and a[i-p] for p in primes(k))
+ return a[n]
+S={
+'AALTO-BH':('Lampio, Östergård and Szöllősi — Butson Home table (updated 23 Nov 2026)','https://wiki.aalto.fi/spaces/Butson/pages/120482304/Matrices%2Bup%2Bto%2Bmonomial%2Bequivalence'),
+'LAMP-GH':('Lampio (2015), Classification of difference matrices and complex Hadamard matrices, Table 3.1','https://urn.fi/URN:ISBN:978-952-60-6471-0'),
+'LAM-LEUNG':('Lam and Leung (2000), On vanishing sums of roots of unity, Theorem 5.2','https://arxiv.org/abs/math/9511209'),
+'EGAN-2026':('Egan, Kotsireas, London and Ó Catháin (2026), Recent progress in the construction of Hadamard matrices, §§1–2, 5.3','https://arxiv.org/html/2610.27175v1'),
+'BRUZDA-2026':('Bruzda, Czifra, Nagy and Szöllősi (2026), Power projections, Gram structures, and finite-field lifting','https://arxiv.org/html/2611.24322v1'),
+'KOLP-8':('Kolpakov (2026), Butson Hadamard matrices of order 8q from finite fields, v1','https://hexagonmath.org/2612.01002v1'),
+'KOLP-12':('Kolpakov (2026), Hadamard sections of Paley matrices, v1, Theorem 1.1 and §2.2','https://hexagonmath.org/2612.01003v1'),
+'SCHUMER-2026':('Schumer (18 Dec 2026), Butson Hadamard matrices BH(106,6) and BH(118,6), §1','https://hexagonmath.org/pdf/2612.04056v1'),
+'ZAI-4':('Zaitsev and collaborators, Quaternary Hadamard matrices — linked explicit matrices','https://www.cs.uleth.ca/~zaitsevv/quaternary.html'),
+'GEXI-BH':('gexi, Butson/GH research archive v0.1.3 — selected constructions and scoped literature coverage','https://doi.org/10.5281/zenodo.25599331'),
+'CHM':('Bruzda, Tadej and Życzkowski, Catalog of Complex Hadamard Matrices','https://matrix-toolbox.github.io/chm/'),
+'DAWSON-1985':('Dawson (1985), A construction for generalized Hadamard matrices GH(4q,EA(q))','https://doi.org/10.1016/0378-3758(85)90030-8'),
+'NUNEZ':('Nuñez Ponasso, Combinatorics of Complex Maximal Determinant Matrices, revised thesis','https://arxiv.org/abs/2404.09040v2'),
+'DE-LAUNEY-DAWSON':('de Launey and Dawson (1994), asymptotic existence of generalized Hadamard matrices','https://doi.org/10.1016/0097-3165(94)90043-4'),
+}
+rec={}
+def row(kind,n,k):
+ return rec.setdefault((kind,n,k),{'id':f'{kind}-{n}-{k}','kind':kind,'order':n,'parameter':k,'status':'not-reviewed','basis':'Not covered by this bounded check','source':'','source_url':'','historical':'','note':'No conclusion in the checked sources; absence of an entry is not nonexistence or a verified open problem.','research_record':''})
+def add(kind,n,k,status,basis,src,note='',replace=False):
+ r=row(kind,n,k)
+ if r['status'] in ('exists','nonexistence') and status in ('exists','nonexistence') and r['status']!=status:
+  raise ValueError(f'Conflicting evidence {kind}({n},{k}): {r} versus {status} {src}')
+ if r['status'] in ('exists','nonexistence') and not replace:return r
+ if r['status']=='open-recent' and status=='open-historical':return r
+ r.update(status=status,basis=basis,source=src,source_url=S[src][1],note=note)
+ return r
+# Small BH grid: exact source statuses (not bulk redistribution of matrix files).
+for n in range(2,151):
+ for k in range(2,18):row('BH',n,k)
+for n,vals in json.loads((P/'bh-baseline.json').read_text()):
+ assert len(vals)==16
+ for k,v in enumerate(vals,2):
+  r=row('BH',n,k)
+  if v=='': assert not weight(n,k),(n,k)
+  elif v=='U':add('BH',n,k,'open-recent','Source explicitly marks U','AALTO-BH','Source marks unknown as of 23 Nov 2026; not a guarantee of current global openness.')
+  elif v=='0':add('BH',n,k,'nonexistence','Source reports zero classes','AALTO-BH','Reported nonexistence; check linked classification for proof.')
+  else: add('BH',n,k,'exists','Source table reports existence','AALTO-BH','Source reports E or a positive classification count; counts are not reproduced here.')
+  r['historical']='Butson Home: '+('blank / weight obstruction' if not v else 'U' if v=='U' else 'zero' if v=='0' else 'positive')
+gh=json.loads((P/'gh-baseline.json').read_text())
+assert len(gh)==239
+assert {(n,k) for n,k,_,_ in gh}=={(n,k) for n in range(2,101) for k in range(2,n+1) if n%k==0 and pp(k)}
+for n,k,s,m in gh:
+ r=add('GH',n,k,{'E':'exists','N':'nonexistence','?':'open-historical'}[s], '2015 Table 3.1'+(f', method {m}' if m else ''),'LAMP-GH',
+       'Marked unresolved in 2015; requires modern literature check.' if s=='?' else 'Source reports this precise elementary abelian group parameter.')
+ r['historical']='Lampio 2015: '+s
+# Recent published/preprint updates and source-explicit open targets.
+for n in [16,17]:
+ add('BH',n,15,'nonexistence','2026 preprint reports nonexistence','BRUZDA-2026','See the proof for the appropriate fixed order.',replace=True)
+for n in range(2,100,2):add('BH',n,6,'exists','2026 survey cited in preprint introduction','SCHUMER-2026','All even orders below 100 are reported known; not an independent matrix replay.')
+for n in (106,118,122,146,202):
+ add('BH',n,6,'exists','2026 preprint: construction or cited source','SCHUMER-2026','106 and 118 are Theorems 1.1 and 1.2; others cited in §1.')
+add('BH',134,6,'open-recent','Source states smallest undecided order 2p','SCHUMER-2026','Explicitly open to the authors on 18 Dec 2026; later coverage not ruled out.')
+add('BH',40,5,'open-recent','Source explicitly states problem remains open','KOLP-8','Nuñez Ponasso Research Problem 9; remaining 8p case in v1, 10 Dec 2026.')
+add('GH',40,5,'open-recent','Prime-alphabet equivalence to BH(40,5)','KOLP-8','At prime group order 5 the two existence questions are equivalent; source-specific open.')
+for n in range(2,151):
+ if n==2 or n%4==0:add('BH',n,2,'exists','Real Hadamard existence survey','EGAN-2026','Orders below 2000 divisible by four are reported known.')
+ elif n>2:add('BH',n,2,'nonexistence','Classical order restriction','EGAN-2026','A real Hadamard matrix of order greater than two requires divisibility by four.')
+ for q in [3,5,7,11,13,17]:
+  if n==q*q:add('BH',n,6,'exists','General prime-square sixth-root construction','EGAN-2026','§5.3 cites Craigen and Szőllősi.')
+for line in (P/'quaternary-points.csv').read_text().splitlines():
+ if not line:continue
+ n=int(line)
+ add('BH',n,4,'exists','Linked explicit fourth-root matrix','ZAI-4','See individual construction file on the source page.')
+# Field families; primary external-source claims and separately archived research.
+for q in range(3,151,2):
+ if not pp(q):continue
+ p=primes(q)[0]
+ for h,condition,src,note in [(4,True,'DAWSON-1985','Classical index-four family.'),(8,q>=7,'KOLP-8','Reported generalized Hadamard construction in v1.'),(12,q>=47 and q!=49,'KOLP-12','Reported Paley-section construction, not an exclusion outside its range.')]:
+  if h*q<=2000 and condition:
+   add('GH',h*q,q,'exists','Literature family: exact hypotheses satisfied',src,note)
+   add('BH',h*q,p,'exists','Additive-character image of GH',src,note)
+# Explicit public gexi archive records, with provenance label preserved.
+for a in csv.DictReader((P/'research-parameters.csv').open()):
+ n,q,p=map(int,[a['order'],a['field_order'],a['characteristic']])
+ for kind,k in [('GH',q),('BH',p)]:
+  r=add(kind,n,k,'exists','Archived verified construction','GEXI-BH','Archived v0.1.3 construction; global first discovery is not asserted.')
+  r['research_record']=a['result_ids']+' | '+a['coverage_status']
+# Elementary general conditions and derivations. Record source chain in words.
+for (kind,n,k),r in list(rec.items()):
+ if kind=='BH':
+  if not weight(n,k):add(kind,n,k,'nonexistence','Proved necessary weight condition','LAM-LEUNG','n is not a nonnegative sum of prime divisors of k.')
+  elif k%n==0:add(kind,n,k,'exists','Fourier construction','EGAN-2026','The n-point Fourier matrix uses n-th roots, which are k-th roots when n divides k.')
+# GH quotient and character; negative transfer only for prime group, never extension fields.
+for (kind,n,k),r in list(rec.items()):
+ if kind!='GH':continue
+ p=primes(k)[0]
+ if r['status']=='exists':
+  j=p
+  while j<=k:
+   if j<k:add('GH',n,j,'exists','Quotient of '+r['id'],r['source'],'Surjective additive group map preserves balanced row differences.')
+   j*=p
+  add('BH',n,p,'exists','Character image of '+r['id'],r['source'],'A nontrivial additive character maps each balanced difference to a vanishing row inner product.')
+ elif r['status']=='nonexistence' and k==p:
+  add('BH',n,p,'nonexistence','Prime-alphabet equivalence to '+r['id'],r['source'],'Prime phase vanishing sums force equal multiplicities; equivalence with GH over the cyclic group of prime order.')
+ elif r['status']=='open-historical' and k==p:
+  add('BH',n,p,'open-historical','Historical prime-alphabet open case',r['source'],'2015 source marks the equivalent GH question open; not yet a modern coverage verdict.')
+# Prime BH positives/negatives may be transferred to the equivalent GH.
+for (kind,n,k),r in list(rec.items()):
+ if kind=='BH' and prime(k) and n%k==0 and r['status'] in ('exists','nonexistence') and ('GH',n,k) in rec:
+  add('GH',n,k,r['status'],'Prime-alphabet equivalence to '+r['id'],r['source'],'Exact equivalence for prime k.')
+# Multiples of the phase and tensor products (within the small BH grid).
+for n in range(2,151):
+ for k in range(2,18):
+  r=row('BH',n,k)
+  for d in range(2,k):
+   parent=rec.get(('BH',n,d))
+   if k%d==0 and parent and parent['status']=='exists':
+    add('BH',n,k,'exists','Phase inclusion from '+parent['id'],parent['source'],'Every d-th root is a k-th root for d dividing k.')
+  for a in range(2,math.isqrt(n)+1):
+   if n%a:continue
+   x=rec.get(('BH',a,k));y=rec.get(('BH',n//a,k))
+   if x and y and x['status']==y['status']=='exists':
+    add('BH',n,k,'exists','Tensor product '+x['id']+' × '+y['id'],x['source'],'Kronecker product; second source is accessible at its record ID.')
+# If a larger phase is impossible, any divisor phase is impossible.
+for n in range(2,151):
+ for k in range(17,1,-1):
+  r=row('BH',n,k)
+  if r['status']=='nonexistence':
+   for d in range(2,k):
+    if k%d==0:add('BH',n,d,'nonexistence','Phase restriction from '+r['id'],r['source'],'A smaller phase alphabet is contained in the larger alphabet.')
+out=sorted(rec.values(),key=lambda r:(r['kind'],r['order'],r['parameter']))
+assert all(r['source'] in S for r in out if r['status']!='not-reviewed')
+assert all(r['order']%r['parameter']==0 for r in out if r['kind']=='GH' and r['status']=='exists')
+assert [row('BH',n,k)['status'] for n,k in [(15,12),(17,12),(19,15),(40,5),(134,6)]]==['open-recent']*5
+assert row('GH',56,7)['status']=='exists'
+assert row('BH',106,6)['status']=='exists'
+assert row('BH',16,15)['status']=='nonexistence'
+assert row('BH',12,4)['status']=='exists'
+with (P/'catalog.csv').open('w',newline='') as f:
+ w=csv.DictWriter(f,fieldnames=out[0].keys());w.writeheader();w.writerows(out)
+(P/'catalog.json').write_text(json.dumps({'last_checked':'2026-12-24','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
+from collections import Counter
+print('Total rows',len(out),Counter(r['status'] for r in out));print('BH grid',Counter(r['status'] for r in out if r['kind']=='BH' and r['order']<=150 and r['parameter']<=17));print('GH historical grid',Counter(r['status'] for r in out if r['kind']=='GH' and r['order']<=100))
+print('Recent BH source open:',[(r['order'],r['parameter']) for r in out if r['kind']=='BH' and r['status']=='open-recent'])
