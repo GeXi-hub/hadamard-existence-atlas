@@ -1,5 +1,7 @@
 # Hadamard Existence Atlas
 
+**[Butson/GH December 26 fixed archive V0.1.4](https://doi.org/10.5281/zenodo.25660424)** · [All versions](https://doi.org/10.5281/zenodo.25599330)
+
 **26 December circulant increment:** [order400 and square-boundary featured proof](https://gexi-hub.github.io/hadamard-existence-atlas/cbh-order400.html), supporting corrected verifier and phase-family records. Ordinary BH/GH catalog count is unchanged (7,440). CBH scope: 4,619 of 4,899 bounded phase-family rows excluded.
 
 **[Interactive literature atlas](https://gexi-hub.github.io/hadamard-existence-atlas/)** · Curated by **gexi** · [ORCID](https://orcid.org/0009-0009-3316-5622)
