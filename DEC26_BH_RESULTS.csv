@@ -1,0 +1,6 @@
+id,category,hypotheses,conclusion,scope,proof
+BH-047,existence,"n=30; h=26","BH(30,26) exists","Exact witness; candidate p=13 instance of existing conjecture; no worldwide-priority or circulant assertion",BH30_26_PROOF.md
+BH-048,nonexistence,"p,q distinct odd primes; a>=1","No BH(p+2q,p^a q)","New p<q and q=3 ranges; p>q>=5 already BH-020",DEC26_BH_PROOF.md
+BH-049,nonexistence,"p>q>=5 primes; p>=11; a>=1; s=7 or 8","No BH(p+s q,p^a q)","Old q=7 branch credited where covered by BH-022",DEC26_BH_PROOF.md
+BH-050,nonexistence,"p>q>=7 primes; a>=1; (p,q) not (11,7) or (13,7)","No BH(p+6q,p^a q)","Two exceptions unresolved by theorem",DEC26_BH_PROOF.md
+BH-051,nonexistence,"66 concrete rows in DEC26_BH_POINTS.csv, a>=1","No BH(n,p^a q) for specified 66 rows","Finite proof replay; overlaps with general families not independent theorem counts; bounded literature coverage",DEC26_BH_PROOF.md

@@ -10,6 +10,10 @@ A living reference for Butson Hadamard matrices BH(n,k) and generalized Hadamard
 - [Butson/GH research archive](https://github.com/GeXi-hub/butson-hadamard-existence-survey) · [v0.1.3 DOI](https://doi.org/10.5281/zenodo.25599331)
 - [Complex Hadamard/MUB research archive](https://github.com/GeXi-hub/complex-hadamard-matrix-results) · [v0.1.3 DOI](https://doi.org/10.5281/zenodo.25599387)
 
+## 26 December living increment
+
+[BH(30,26) complete construction and witness](https://gexi-hub.github.io/hadamard-existence-atlas/bh30-26.html) · [66 nonexistence points](DEC26_BH_POINTS.csv) · [Five research groups](DEC26_BH_RESULTS.csv) · [Mathematical proof and exact finite replay](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/DEC26_BH_PROOF.md). This adds 67 distinct parameter records and updates the literature-deduced BH(98,10) status; theorem instances are not independent discovery counts. Frozen DOI unchanged.
+
 ## 25 December proof supplement
 
 [BH-029–030](DEC25B_RESULTS.csv) · [Statements and proof](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/RESEARCH_UPDATE_2026-12-25B.md). Explicit general-index bounds plus an analytic proof improvement for existing GH32/GH64 ranges; no additional enumerated parameters and no new DOI.

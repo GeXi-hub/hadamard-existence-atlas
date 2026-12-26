@@ -204,6 +204,18 @@ for p in range(7,101):
 for n,k,id in [(27,35,'BH-023'),(36,55,'BH-024'),(32,35,'BH-021'),(68,143,'BH-021')]:
  research_point('BH',n,k,'nonexistence',id,'Exact instance; see the broader theorem and phase scope.')
 
+# Dec 26 exact new research points and separately credited older deduction.
+S['GEXI-BH-DEC26']=('Xi Ge, 26 Dec 2026 living research increment BH-047–051','https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/RESEARCH_UPDATE_2026-12-26.md')
+r=add('BH',30,26,'exists','Exact 30 by 30 bordered construction','GEXI-BH-DEC26','BH-047: all 435 row and 435 column pairs checked in Z[x]/Phi_26(x); p=13 case of Conjecture 1 in arXiv:2511.11230. Bounded novelty screening only.')
+r['research_record']='BH-047'
+for a in csv.DictReader((P/'DEC26_BH_POINTS.csv').open()):
+ n,k,p,q,s=map(int,[a['n'],a['phase'],a['p'],a['q'],a['s']])
+ assert n==p+s*q and k==p*q
+ r=add('BH',n,k,'nonexistence','Dated exact proof, test '+a['method'],'GEXI-BH-DEC26',f'BH-051: proof applies to BH({n},{p}^a · {q}) for every a>=1. Candidate priority, not global-first assertion.')
+ r['research_record']='BH-051'
+S['SCHMIDT-WONG-XIANG']=('Schmidt–Wong–Xiang (2021), Butson construction for elementary abelian groups; tensor with H2','https://www3.ntu.edu.sg/home/Bernhard/Publications/pub/BH_Constructions.pdf')
+add('BH',98,10,'exists','Literature deduction: BH(49,10) tensor real H2','SCHMIDT-WONG-XIANG','7=2+5 gives BH(49,10) by published construction; tensor with H2; not an independent new existence claim.')
+
 out=sorted(rec.values(),key=lambda r:(r['kind'],r['order'],r['parameter']))
 assert all(r['source'] in S for r in out if r['status']!='not-reviewed')
 assert all(r['order']%r['parameter']==0 for r in out if r['kind']=='GH' and r['status']=='exists')
@@ -216,7 +228,7 @@ assert row('BH',16,15)['status']=='nonexistence'
 assert row('BH',12,4)['status']=='exists'
 with (P/'catalog.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=out[0].keys());w.writeheader();w.writerows(out)
-(P/'catalog.json').write_text(json.dumps({'last_checked':'2026-12-25','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
+(P/'catalog.json').write_text(json.dumps({'last_checked':'2026-12-26','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
 from collections import Counter
 print('Total rows',len(out),Counter(r['status'] for r in out));print('BH grid',Counter(r['status'] for r in out if r['kind']=='BH' and r['order']<=150 and r['parameter']<=17));print('GH historical grid',Counter(r['status'] for r in out if r['kind']=='GH' and r['order']<=100))
 print('Recent BH source open:',[(r['order'],r['parameter']) for r in out if r['kind']=='BH' and r['status']=='open-recent'])

@@ -1,0 +1,11 @@
+Four permutation tests and all 156 joint difference counts PASS
+Original block matrix: 435 row pairs PASS
+Original block matrix: 435 column pairs PASS
+Dephased matrix: 435 row pairs PASS
+Dephased matrix: 435 column pairs PASS
+BH1 round-trip: 435 row pairs PASS
+BH1 round-trip: 435 column pairs PASS
+CSV round-trip: 435 row pairs PASS
+CSV round-trip: 435 column pairs PASS
+BH30_26.bh1 907 b7a550ab5b9ac3173e2871e70e05532595d2340f08b4cb77877bf91dfe228156
+BH30_26_exponents.csv 2325 8dcd4448f0b96e1f5f3938943a27196c5fa176d0d84249d6787e798c08ead0f1
