@@ -1,5 +1,7 @@
 # Hadamard Existence Atlas
 
+**26 December circulant increment:** [order400 and square-boundary featured proof](https://gexi-hub.github.io/hadamard-existence-atlas/cbh-order400.html), supporting corrected verifier and phase-family records. Ordinary BH/GH catalog count is unchanged (7,440). CBH scope: 4,619 of 4,899 bounded phase-family rows excluded.
+
 **[Interactive literature atlas](https://gexi-hub.github.io/hadamard-existence-atlas/)** · Curated by **gexi** · [ORCID](https://orcid.org/0009-0009-3316-5622)
 
 A living reference for Butson Hadamard matrices BH(n,k) and generalized Hadamard matrices GH(n;EA(q)). Includes a bounded evidence grid, explicit source-marked recent and historical open cases, source references, and selected published and archived families. Initial BH grid: orders 2–150 and phases 2–17. GH baseline: every eligible pair with order 2–100. Selected larger parameters are indexed separately.
