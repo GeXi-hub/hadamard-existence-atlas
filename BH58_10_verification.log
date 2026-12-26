@@ -1,0 +1,9 @@
+All 28 nonzero lags: exact residue counts PASS
+Exceptional lags W=7: [4, 10, 19, 25]
+Original block matrix: 1653 row pairs, 1653 column pairs, 116 norms PASS
+Dephased matrix: 1653 row pairs, 1653 column pairs, 116 norms PASS
+BH1 decode: 1653 row pairs, 1653 column pairs, 116 norms PASS
+CSV decode: 1653 row pairs, 1653 column pairs, 116 norms PASS
+BH1: 3371 bytes, SHA-256 3ee2c20f51d98c5a63622462370b57b981c3a76c20466a41932abf930d4e6aea
+CSV: 6728 bytes, SHA-256 f08036e0083cfa9fd3a1dd0a57b0a6fdb9270e34b2a9d4f41aff361917faaf9d
+BH1/CSV equality, dephasing, dimensions and exact orthogonality PASS
