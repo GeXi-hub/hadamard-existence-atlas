@@ -1,0 +1,2 @@
+id,category,hypotheses,conclusion,scope,proof
+BH-058,nonexistence,"a>=1; b>=1","BH(79,13^a*11^b) does not exist","Extends BH-051 b=1 to arbitrary b; unrestricted BH",BH79_ALL_POWERS.md
