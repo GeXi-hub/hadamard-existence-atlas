@@ -37,4 +37,4 @@ A living reference for Butson Hadamard matrices BH(n,k) and generalized Hadamard
 
 The atlas is distinct from the research archives and has no separate DOI. Historical open markers are not claims of global openness. Corrections welcome via Issues. Third-party source material retains its source rights; external matrices are linked rather than redistributed.
 
-ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation. ChatGPT is not an author.
+

@@ -52,4 +52,4 @@ The displayed/downloaded exponent matrix D is the dephasing of H: if h_ij encode
 
 **Scope and provenance.** The two-circulant block method is established in the literature; see [Czifra, Matolcsi and Szőllősi, §4](https://arxiv.org/html/2511.11230#S4), which gives BH(34,10). This explicit residue partition provides the stated BH(58,10) witness. The whole matrix is not asserted circulant; the [square-free obstruction in acprk's Theorem S′](https://github.com/acprk/butson-hadamard-prime-once) excludes CBH(58,10). No exhaustive worldwide priority claim is made. The existing v0.1.3 DOI identifies an earlier frozen archive, not this witness.
 
-Original proof and data: CC BY 4.0. Verification code: MIT. ChatGPT assisted with organizing research records, developing and checking mathematical arguments, developing and running verification programs, literature searches, and archive preparation.
+Original proof and data: CC BY 4.0. Verification code: MIT. 
