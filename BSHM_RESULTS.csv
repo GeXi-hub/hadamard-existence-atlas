@@ -7,3 +7,5 @@ BSHM-005,restricted nonexistence and necessary condition,66×144 sign block,Twel
 BSHM-006,restricted nonexistence,"SRG(144,66,30,30)",Fixed 3060 Cayley graphs; mod-3 certificate,At most 45 negative-space and 54 extended-space orthogonal sign rows,BSHM_SRG.md,R3 theorem 6.1 and corollary 6.2
 BSHM-007,restricted nonexistence and construction,"Known halved Leonard graphs A,B",Fixed graph eigenspaces,B has neither sign basis; A positive eigenspace has 66 sign rows,BSHM_SRG.md,R3 theorem 6.3
 BSHM-008,conditional exact maximum and witness,Graph A; 144 columns,Prescribed partition contrast basis; sign complement,Maximum 38; 105×144 partial matrix not completable; conditional 58/22 bounds,BSHM_SRG.md,"R3 theorem 6.4, corollary 6.5, proposition 6.6"
+BSHM-009,existence,"144,66,6,-6; 144,78,6,-6",Explicit four-phase realification and unbiased Hadamard pair,One witness for both complementary splits; conditional general construction lemma,BSHM144_EXISTENCE.md,V1 construction
+BSHM-010,construction,"SRG(144,66,30,30)",78 row-normalized graphs from fixed H144,77 distinct isomorphism classes within this construction,BSHM144_EXISTENCE.md,V1 graph theorem

@@ -1,6 +1,6 @@
 # Hadamard Existence Atlas
 
-**27 December BSHM section:** [balanced splittable Hadamard matrix proofs](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html), [result register](BSHM_RESULTS.csv), [105-row exact sign matrix](BSHM144_partial105.csv). Restricted model results are separate from the ordinary BH/GH and CBH counts; the general 144-order problem is still open.
+**27 December BSHM section:** [balanced splittable Hadamard matrix proofs](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html), [result register](BSHM_RESULTS.csv), [105-row exact sign matrix](BSHM144_partial105.csv). Restricted model results are separate from the ordinary BH/GH and CBH counts; a later explicit [144×144 witness](BSHM144_full.csv) verifies both complementary splits (BSHM-009–010).
 
 **[Butson/GH December 26 fixed archive V0.1.4](https://doi.org/10.5281/zenodo.25660424)** · [All versions](https://doi.org/10.5281/zenodo.25599330)
 
