@@ -18,6 +18,8 @@ A living reference for Butson Hadamard matrices BH(n,k) and generalized Hadamard
 - [Butson/GH research archive](https://github.com/GeXi-hub/butson-hadamard-existence-survey) · [v0.1.3 DOI](https://doi.org/10.5281/zenodo.25599331)
 - [Complex Hadamard/MUB research archive](https://github.com/GeXi-hub/complex-hadamard-matrix-results) · [v0.1.3 DOI](https://doi.org/10.5281/zenodo.25599387)
 
+**28 December R6 update:** [featured cyclic proof](cbh-order400.html) · [R6 bounded table](CBH_II_Parameters_R6.csv) · [55 prime-support families](CBH_II_Pairs_R6.csv). All 509 order-400 bounded rows are excluded; 4,620/4,900 overall, 280 unclassified. Ordinary BH32 rank-three [proof](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/e2da723c39dd03b97242b5b8e8373352952a123b/BH32_RANK3_POINTS.md) gives structural restrictions only, not additional ordinary parameter exclusions.
+
 ## 26 December living increment
 
 [BH(30,26) complete construction and witness](https://gexi-hub.github.io/hadamard-existence-atlas/bh30-26.html) · [66 nonexistence points](DEC26_BH_POINTS.csv) · [Five research groups](DEC26_BH_RESULTS.csv) · [Mathematical proof and exact finite replay](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/DEC26_BH_PROOF.md). This adds 67 distinct parameter records and updates the literature-deduced BH(98,10) status; theorem instances are not independent discovery counts. Frozen DOI unchanged.

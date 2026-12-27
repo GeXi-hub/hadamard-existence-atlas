@@ -1,0 +1,56 @@
+q,r,reason,status_for_all_positive_exponents,method_R6,LL_a0,DD33_a0,prime0,prime1,tests
+11,31,C3,nonexistence,R5,0,0,,,
+11,41,C3,nonexistence,R5,0,0,,,
+11,61,C3,nonexistence,R5,1,0,,,
+11,71,C3,nonexistence,R5,0,0,,,
+11,101,C3,nonexistence,R5,0,0,,,
+11,151,open,nonexistence,conductor and direct,1,0,9966001,10298201,392900
+11,251,integral,nonexistence,R5,1,0,,,
+11,331,open,nonexistence,conductor and direct,1,0,11469151,11651201,455300
+11,1321,open,nonexistence,conductor and direct,1,0,13077901,13804451,638500
+11,61681,open,nonexistence,conductor and direct,1,0,407094601,508868251,940860
+31,41,C3,nonexistence,R5,0,0,,,
+31,61,open,nonexistence,direct,0,0,10211401,10400501,24709700
+31,71,open,nonexistence,direct,1,0,10014551,11335151,40
+31,101,open,nonexistence,direct,1,0,10958501,12367451,4840
+31,151,open,nonexistence,conductor and direct,1,0,10298201,11000351,18596900
+31,251,open,nonexistence,conductor and direct,1,0,10893401,12060551,4840
+31,331,open,nonexistence,conductor and direct,1,0,10261001,13339301,18755300
+31,1321,open,nonexistence,conductor and direct,1,0,22523051,28665701,19626500
+31,61681,open,nonexistence,conductor and direct,1,0,191211101,573633301,11728860
+41,61,open,nonexistence,direct,1,1,10629251,11379551,60251700
+41,71,open,nonexistence,direct,1,0,11207351,11644001,40
+41,101,integral,nonexistence,R5,1,1,,,
+41,151,open,nonexistence,conductor and direct,1,0,13001101,14239301,49538900
+41,251,integral,nonexistence,R5,1,0,,,
+41,331,open,nonexistence,conductor and direct,1,0,10856801,18320851,49745300
+41,1321,open,nonexistence,conductor and direct,1,1,24372451,32496601,50880500
+41,61681,open,nonexistence,conductor and direct,1,0,1264460501,2781813101,21586860
+61,71,open,nonexistence,direct,1,0,bound,bound,0
+61,101,integral,nonexistence,R5,1,1,,,
+61,151,open,nonexistence,conductor and direct,1,0,10592651,11053201,258900
+61,251,open,nonexistence,conductor and direct,1,0,20669851,22966501,20
+61,331,open,nonexistence,conductor and direct,1,0,12114601,24229201,561300
+61,1321,open,nonexistence,conductor and direct,1,1,8058101,12087151,2224500
+61,61681,open,nonexistence,conductor and direct,1,0,376254101,1693143451,5430
+71,101,open,nonexistence,direct,1,0,bound,bound,0
+71,151,open,nonexistence,conductor and direct,1,0,bound,bound,0
+71,251,open,nonexistence,conductor and direct,1,0,bound,bound,0
+71,331,open,nonexistence,conductor and direct,1,0,bound,bound,0
+71,1321,open,nonexistence,conductor and direct,1,0,bound,bound,0
+71,61681,open,nonexistence,conductor and direct,1,0,bound,bound,0
+101,151,open,nonexistence,conductor and direct,1,0,16776101,18301201,410850
+101,251,open,nonexistence,conductor and direct,1,0,17745701,19013251,40
+101,331,open,nonexistence,conductor and direct,1,0,10029301,26744801,905250
+101,1321,integral,nonexistence,R5,1,1,,,
+101,61681,integral,nonexistence,R5,1,0,,,
+151,251,open,nonexistence,conductor and direct,1,0,11370301,45481201,20
+151,331,open,nonexistence,conductor and direct,1,0,57478151,59977201,1365300
+151,1321,open,nonexistence,conductor and direct,1,0,19947101,49867751,5404500
+151,61681,open,nonexistence,conductor and direct,1,0,2794149301,5122607051,5430
+251,331,integral,nonexistence,R5,1,0,,,
+251,1321,integral,nonexistence,R5,1,0,,,
+251,61681,open,nonexistence,conductor and direct,1,0,774096551,7740965501,20
+331,1321,open,nonexistence,conductor and direct,1,0,240488051,262350601,11764500
+331,61681,open,nonexistence,conductor and direct,1,0,11229026051,12249846601,5430
+1321,61681,open,nonexistence,conductor and direct,1,0,73332540901,81480601001,5430

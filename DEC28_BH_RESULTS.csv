@@ -1,0 +1,6 @@
+id,category,hypotheses,conclusion,scope,proof
+BH-059,circulant conductor restriction,"h=2^a m, m odd, 5∤m","Adjacent and central Fourier products reduce to conductor b=gcd(m,N0), S0 has 16 primes",CBH order400 only; not entrywise conductor restriction,R6-order400.md
+BH-060,circulant nonexistence,5∤m; see Theorem H for three precise conditions on b,"CBH(400,2^a m) excluded; includes m=1023 and all 41 former two-prime support families",509 bounded order400 rows all excluded; 4620/4900 bounded rows; 55/55 prime-support families; not all phases,R6-order400.md
+BH-061,circulant exact conditional classification,p>=5 prime; 4|h; m odd part with at most two distinct prime divisors or m<1287,"CBH(16p^2,h) exists iff p|h","R4 and R6 necessity, existing Do Duc-Schmidt sufficiency; p>=7 already covered by R4",R6-order400.md
+BH-062,structural rank-three bound,"BH(32,7^a*5^b), a>=1, b>=2; centered F5 rank=3","max(h,l)<=25 distinct row and column points",Not a general BH nonexistence; equality unresolved,BH32_RANK3_POINTS.md
+BH-063,structural direction restriction,"BH(32,7^a*5^b), a>=1,b>=2; centered F5 rank=3; column differences all 31 directions",4<=h<=6; zero row-point multiplicity>=7; all nonzero multiplicities divisible by 5,Transpose also valid; restricted structure only,BH32_RANK3_POINTS.md
