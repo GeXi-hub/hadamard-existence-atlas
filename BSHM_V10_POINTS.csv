@@ -1,0 +1,22 @@
+order,split_rows,a,b,status,baseline,proof_id,attribution
+72,12,12,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+120,12,12,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+168,12,12,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+120,20,20,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+200,20,20,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+280,20,20,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+168,28,28,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+280,28,28,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+392,28,28,0,exists,JLS Table 5,BSHM-011,paired multiplication; scoped priority
+20,3,3,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+28,3,3,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+36,3,3,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+44,3,3,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+88,7,7,-1,exists,JLS Table 6,BSHM-014,fixed explicit matrix
+72,11,11,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+120,11,11,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+120,19,19,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+200,19,19,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+168,27,27,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+280,27,27,-1,exists,JLS Table 6,BSHM-011,deduction using prior method
+72,7,7,-1,not determined by these proofs,JLS Table 6,,not nonexistence

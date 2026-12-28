@@ -6,6 +6,8 @@
 
 **27 December BH-058:** [Order-79 higher-phase proof](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/4d475f0b4c9f1461cf171e388ea055f394161a37/BH79_ALL_POWERS.md), [theorem register](DEC27_BH_RESULTS.csv): unrestricted BH(79,13^a11^b) nonexistence for all a,b≥1. Extends earlier b=1 range; no additional square-free point.
 
+**28 December BSHM V10 recovery:** [six additional grouped records](BSHM_RESULTS.csv), [20 resolved JLS parameters and one unresolved case](BSHM_V10_POINTS.csv), [strict proofs and finite witnesses](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/BSHM_V10_RECOVERY.md). Includes the explicit order-88 double split; real and quaternary unbiased pairs are separately indexed.
+
 **27 December BSHM section:** [balanced splittable Hadamard matrix proofs](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html), [result register](BSHM_RESULTS.csv), [105-row exact sign matrix](BSHM144_partial105.csv). Restricted model results are separate from the ordinary BH/GH and CBH counts; a later explicit [144×144 witness](BSHM144_full.csv) verifies both complementary splits (BSHM-009–010).
 
 **[Butson/GH December 28 fixed archive V0.1.5](https://doi.org/10.5281/zenodo.25692357)** · [All versions](https://doi.org/10.5281/zenodo.25599330)
