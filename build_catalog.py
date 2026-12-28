@@ -216,6 +216,21 @@ for a in csv.DictReader((P/'DEC26_BH_POINTS.csv').open()):
 S['SCHMIDT-WONG-XIANG']=('Schmidt–Wong–Xiang (2021), Butson construction for elementary abelian groups; tensor with H2','https://www3.ntu.edu.sg/home/Bernhard/Publications/pub/BH_Constructions.pdf')
 add('BH',98,10,'exists','Literature deduction: BH(49,10) tensor real H2','SCHMIDT-WONG-XIANG','7=2+5 gives BH(49,10) by published construction; tensor with H2; not an independent new existence claim.')
 
+# Dec 28 R9 recovery, ordinary BH only; four GH witnesses are indexed separately.
+S['GEXI-BH-R9']=('R9 recovery and attribution audit, 28 December 2026','https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/BH_R9_RECOVERED_PROOF.md')
+for a in csv.DictReader((P/'BH_R9_RECOVERED_POINTS.csv').open()):
+ n,k=int(a['order']),int(a['phase'])
+ src='GEXI-BH-R9'
+ if a['attribution']=='external-derived' and a['method'].startswith('Bruzda'):src='BRUZDA-2026'
+ if a['method'].startswith('Schmidt'):src='SCHMIDT-WONG-XIANG'
+ if a['method'].startswith('Bruzda') and 'Remark' in a['method']:src='BRUZDA-2026'
+ note=a['attribution']+'; see R9 attribution audit and exact verifier. Not a global-first assertion.'
+ r=add('BH',n,k,a['status'],a['method'],src,note)
+ r['research_record']='R9 recovery — priority pending' if a['attribution']=='historical-verified-priority-pending' else 'R9 recovery — external credit'
+ if a['method']=='GH64 four-field witness':
+  r=add('GH',n,k,'exists',a['method'],'GEXI-BH-R9','Same recovered construction as corresponding prime-phase BH; priority pending.')
+  r['research_record']='R9 recovery — priority pending'
+
 out=sorted(rec.values(),key=lambda r:(r['kind'],r['order'],r['parameter']))
 assert all(r['source'] in S for r in out if r['status']!='not-reviewed')
 assert all(r['order']%r['parameter']==0 for r in out if r['kind']=='GH' and r['status']=='exists')
@@ -228,7 +243,7 @@ assert row('BH',16,15)['status']=='nonexistence'
 assert row('BH',12,4)['status']=='exists'
 with (P/'catalog.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=out[0].keys());w.writeheader();w.writerows(out)
-(P/'catalog.json').write_text(json.dumps({'last_checked':'2026-12-26','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
+(P/'catalog.json').write_text(json.dumps({'last_checked':'2026-12-28','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
 from collections import Counter
 print('Total rows',len(out),Counter(r['status'] for r in out));print('BH grid',Counter(r['status'] for r in out if r['kind']=='BH' and r['order']<=150 and r['parameter']<=17));print('GH historical grid',Counter(r['status'] for r in out if r['kind']=='GH' and r['order']<=100))
 print('Recent BH source open:',[(r['order'],r['parameter']) for r in out if r['kind']=='BH' and r['status']=='open-recent'])

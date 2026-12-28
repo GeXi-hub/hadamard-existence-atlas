@@ -1,0 +1,6 @@
+BH(116,355): exact multiplicities and all local group inequalities PASS
+GH/BH 14528 227 64 positive cross characters; 8 distinct directions each PASS
+GH/BH 15296 239 64 positive cross characters; 8 distinct directions each PASS
+GH/BH 16064 251 64 positive cross characters; 8 distinct directions each PASS
+GH/BH 16832 263 64 positive cross characters; 8 distinct directions each PASS
+PASS 345 finite indexed rows; {'No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively': 39, 'Ordinary cyclotomic determinant': 57, 'Projected row sum norm': 118, 'Bruzda et al. Lemma 3.1 and equation (11): no integer triple': 41, 'Projected determinant': 79, 'Schmidt–Wong–Xiang Corollary 3.2': 3, 'Bruzda et al., arXiv:2611.24322 Remark 3.5': 1, 'Bruzda et al. Theorem 3.3': 2, 'Large-prime inequality (s-3)^2+3': 1, 'GH64 four-field witness': 4}

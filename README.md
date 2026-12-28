@@ -1,5 +1,9 @@
 # Hadamard Existence Atlas
 
+## 28 December — R9 ordinary BH/GH index recovery
+
+[Proof and attribution audit](BH_R9_RECOVERED_PROOF.md) · [345 BH updates](BH_R9_RECOVERED_POINTS.csv) · [Exact verifier](verify_BH_R9_recovered.py) · [Replay log](BH_R9_RECOVERED_RECHECK.log). Recovered 337 previously unindexed nonexistence pairs and four historical GH/BH constructions; corrected BH(116,355) to nonexistence and BH(25,14), BH(49,10), BH(49,15) to existence by earlier literature. The ordinary atlas now has 7,785 distinct BH/GH records (345 additions, including four separately indexed GH records; four status corrections). Historical verified results, external deductions and direct external coverage are separately attributed. No new DOI, no claim of 345 independent discoveries.
+
 **27 December BH-058:** [Order-79 higher-phase proof](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/4d475f0b4c9f1461cf171e388ea055f394161a37/BH79_ALL_POWERS.md), [theorem register](DEC27_BH_RESULTS.csv): unrestricted BH(79,13^a11^b) nonexistence for all a,b≥1. Extends earlier b=1 range; no additional square-free point.
 
 **27 December BSHM section:** [balanced splittable Hadamard matrix proofs](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html), [result register](BSHM_RESULTS.csv), [105-row exact sign matrix](BSHM144_partial105.csv). Restricted model results are separate from the ordinary BH/GH and CBH counts; a later explicit [144×144 witness](BSHM144_full.csv) verifies both complementary splits (BSHM-009–010).

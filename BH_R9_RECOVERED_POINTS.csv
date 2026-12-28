@@ -1,0 +1,346 @@
+order,phase,status,method,attribution,prior_atlas_status
+13,21,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+16,21,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+17,21,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+17,33,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+19,21,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+19,35,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+19,39,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+20,33,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+22,21,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+22,39,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+23,33,nonexistence,Projected row sum norm,external-derived,absent
+23,51,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+25,14,exists,Schmidt–Wong–Xiang Corollary 3.2,external-derived,not-reviewed
+25,39,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+25,57,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+26,33,nonexistence,Projected determinant,external-derived,absent
+26,35,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+26,51,nonexistence,Projected row sum norm,external-derived,absent
+28,39,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+28,57,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+29,33,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+29,51,nonexistence,Projected row sum norm,external-derived,absent
+29,69,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+31,57,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+31,65,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+32,33,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+32,51,nonexistence,Projected determinant,external-derived,absent
+32,69,nonexistence,Projected row sum norm,external-derived,absent
+33,91,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+34,39,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+34,57,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+35,33,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+35,51,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+35,69,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+35,87,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+37,39,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+37,51,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+37,93,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+37,143,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+38,33,nonexistence,Projected row sum norm,external-derived,absent
+38,51,nonexistence,Projected row sum norm,external-derived,absent
+38,69,nonexistence,Projected determinant,external-derived,absent
+38,87,nonexistence,Projected row sum norm,external-derived,absent
+39,85,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+40,57,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+40,93,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+41,33,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+41,51,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+41,57,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+41,69,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+41,87,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+41,119,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+43,57,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+43,93,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+43,111,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+44,65,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+44,69,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+44,87,nonexistence,Projected determinant,external-derived,absent
+46,39,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+46,57,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+46,93,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+46,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+47,51,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+47,69,nonexistence,Projected row sum norm,external-derived,absent
+47,87,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+47,123,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+47,221,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+49,10,exists,Schmidt–Wong–Xiang Corollary 3.2,external-derived,not-reviewed
+49,15,exists,Schmidt–Wong–Xiang Corollary 3.2,external-derived,not-reviewed
+49,93,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+49,111,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+49,129,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+50,51,nonexistence,Projected determinant,external-derived,absent
+50,69,nonexistence,Projected row sum norm,external-derived,absent
+50,87,nonexistence,"Bruzda et al., arXiv:2611.24322 Remark 3.5",external-explicit,absent
+50,123,nonexistence,Projected row sum norm,external-derived,absent
+50,143,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+51,77,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+51,115,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+52,57,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+52,93,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+52,111,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+52,129,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+53,69,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+53,123,nonexistence,Projected row sum norm,external-derived,absent
+53,141,nonexistence,Projected row sum norm,external-derived,absent
+55,57,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+55,93,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+55,111,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+55,129,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+56,69,nonexistence,Projected determinant,external-derived,absent
+56,85,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+56,123,nonexistence,Projected determinant,external-derived,absent
+56,141,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+57,65,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+57,253,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+58,93,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+58,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+58,119,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+58,129,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+59,51,nonexistence,Projected row sum norm,external-derived,absent
+59,87,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+59,91,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+59,119,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+59,123,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+59,141,nonexistence,Projected row sum norm,external-derived,absent
+59,159,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+61,87,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+61,93,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+61,111,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+61,129,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+62,51,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+62,69,nonexistence,Projected row sum norm,external-derived,absent
+62,87,nonexistence,Projected determinant,external-derived,absent
+62,95,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+62,123,nonexistence,Projected row sum norm,external-derived,absent
+62,141,nonexistence,Projected determinant,external-derived,absent
+62,159,nonexistence,Projected row sum norm,external-derived,absent
+62,187,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+63,143,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+64,57,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+64,93,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+64,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+64,129,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+64,133,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+64,221,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+65,51,nonexistence,Bruzda et al. Theorem 3.3,external-derived,absent
+65,69,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+65,87,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+65,123,nonexistence,Bruzda et al. Theorem 3.3,external-derived,absent
+65,141,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+65,159,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+65,161,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+65,177,nonexistence,Projected row sum norm,external-derived,absent
+65,203,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+65,437,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+67,93,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+67,129,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+67,183,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+68,69,nonexistence,Projected determinant,external-derived,absent
+68,123,nonexistence,Projected row sum norm,external-derived,absent
+68,141,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+68,159,nonexistence,Projected determinant,external-derived,absent
+68,177,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+68,209,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+69,217,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+69,319,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+70,57,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+70,93,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+70,111,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+70,183,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+70,247,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+71,87,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+71,123,nonexistence,Projected row sum norm,external-derived,absent
+71,141,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+71,159,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+71,177,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+71,377,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+72,91,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+73,57,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+73,77,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+73,85,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+73,93,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+73,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+73,129,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+73,183,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+73,201,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+73,217,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+73,341,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+74,69,nonexistence,Projected determinant,external-derived,absent
+74,87,nonexistence,Projected determinant,external-derived,absent
+74,123,nonexistence,Projected determinant,external-derived,absent
+74,141,nonexistence,Projected row sum norm,external-derived,absent
+74,159,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+74,177,nonexistence,Projected determinant,external-derived,absent
+74,323,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+75,119,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+75,403,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+75,493,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+76,93,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+76,129,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+76,143,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+76,183,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+76,201,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+77,69,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+77,87,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+77,111,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+77,123,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+77,141,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+77,159,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+77,177,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+77,213,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+79,93,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+79,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+79,129,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+79,183,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+79,185,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+79,187,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+79,201,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+79,219,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+79,259,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+80,87,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+80,123,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+80,141,nonexistence,Projected determinant,external-derived,absent
+80,159,nonexistence,Projected row sum norm,external-derived,absent
+80,177,nonexistence,Projected row sum norm,external-derived,absent
+80,213,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+81,95,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+81,221,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+81,667,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+82,93,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+82,111,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+82,129,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+82,183,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+82,201,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+82,219,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+82,299,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+83,69,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+83,87,nonexistence,Projected row sum norm,external-derived,absent
+83,91,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+83,123,nonexistence,Projected row sum norm,external-derived,absent
+83,141,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+83,177,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+83,187,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+83,213,nonexistence,Projected row sum norm,external-derived,absent
+83,287,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+85,91,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+85,93,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+85,123,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+85,129,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+85,183,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+85,201,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+85,219,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+85,237,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+85,301,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+85,713,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+86,87,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+86,123,nonexistence,Projected determinant,external-derived,absent
+86,141,nonexistence,Projected row sum norm,external-derived,absent
+86,159,nonexistence,Projected determinant,external-derived,absent
+86,161,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+86,177,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+86,213,nonexistence,Projected determinant,external-derived,absent
+87,205,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+87,209,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+87,481,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+88,93,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+88,111,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+88,129,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+88,183,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+88,201,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+88,219,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+88,237,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+89,69,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+89,129,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+89,133,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+89,143,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+89,159,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+89,177,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+89,213,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+89,249,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+89,287,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+90,143,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+91,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+91,129,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+91,183,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+91,201,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+91,219,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+91,237,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+91,629,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+91,899,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+92,87,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+92,119,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+92,123,nonexistence,Projected determinant,external-derived,absent
+92,141,nonexistence,Projected determinant,external-derived,absent
+92,145,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+92,159,nonexistence,Projected row sum norm,external-derived,absent
+92,177,nonexistence,Projected determinant,external-derived,absent
+92,213,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+92,249,nonexistence,Projected row sum norm,external-derived,absent
+93,301,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+93,451,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+93,703,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+94,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+94,129,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+94,183,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+94,187,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+94,201,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+94,203,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+94,217,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+94,219,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+94,237,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+95,87,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+95,123,nonexistence,Projected row sum norm,external-derived,absent
+95,141,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+95,159,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+95,177,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+95,213,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+95,249,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+95,267,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+95,319,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+95,533,nonexistence,Ordinary cyclotomic determinant,external-derived,absent
+96,187,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+96,209,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+97,91,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+97,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+97,129,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+97,141,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+97,183,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+97,201,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+97,219,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+97,237,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+97,247,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+97,341,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+97,851,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+98,87,nonexistence,Projected determinant,external-derived,absent
+98,123,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+98,141,nonexistence,Projected determinant,external-derived,absent
+98,155,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+98,159,nonexistence,Projected determinant,external-derived,absent
+98,177,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+98,213,nonexistence,Projected row sum norm,external-derived,absent
+98,221,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+98,249,nonexistence,Projected determinant,external-derived,absent
+98,267,nonexistence,Bruzda et al. Lemma 3.1 and equation (11): no integer triple,external-derived,absent
+98,319,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+99,161,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+99,203,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+99,235,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+99,697,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+100,93,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+100,111,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+100,129,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+100,183,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+100,201,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+100,217,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+100,219,nonexistence,Projected row sum norm,historical-verified-priority-pending,absent
+100,237,nonexistence,No ternary multiplicity triple; direct extension of previously used Gram argument to p=1 mod 3; excluded conservatively,historical-verified-priority-pending,absent
+100,253,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+100,377,nonexistence,Projected determinant,historical-verified-priority-pending,absent
+116,355,nonexistence,Large-prime inequality (s-3)^2+3,historical-verified-priority-pending,not-reviewed
+14528,227,exists,GH64 four-field witness,historical-verified-priority-pending,absent
+15296,239,exists,GH64 four-field witness,historical-verified-priority-pending,absent
+16064,251,exists,GH64 four-field witness,historical-verified-priority-pending,absent
+16832,263,exists,GH64 four-field witness,historical-verified-priority-pending,absent
