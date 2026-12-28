@@ -1,5 +1,7 @@
 # Hadamard Existence Atlas
 
+**28 December quantum Hadamard recovery:** [QH proof atlas](https://gexi-hub.github.io/hadamard-existence-atlas/quantum-hadamard.html) · [10 theorem records](QH_R11_RESULTS.csv). Mixed canonical-trace algebras, separate from ordinary BH/GH and BSHM.
+
 ## 28 December — R9 ordinary BH/GH index recovery
 
 [Proof and attribution audit](BH_R9_RECOVERED_PROOF.md) · [345 BH updates](BH_R9_RECOVERED_POINTS.csv) · [Exact verifier](verify_BH_R9_recovered.py) · [Replay log](BH_R9_RECOVERED_RECHECK.log). Recovered 337 previously unindexed nonexistence pairs and four historical GH/BH constructions; corrected BH(116,355) to nonexistence and BH(25,14), BH(49,10), BH(49,15) to existence by earlier literature. The ordinary atlas now has 7,785 distinct BH/GH records (345 additions, including four separately indexed GH records; four status corrections). Historical verified results, external deductions and direct external coverage are separately attributed. No new DOI, no claim of 345 independent discoveries.

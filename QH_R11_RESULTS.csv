@@ -1,0 +1,11 @@
+id,status,parameters,scope,source_theorem,proof
+QH-001,explicit construction,"finite group G with central Z; |Z|=[G:Z], quotient exponent <=2",group-basis diagonal QH; bare existence subsumed by QH-003,3.3,QH_R11_PROOFS.md#qh-001--diagonal-group-algebra-construction
+QH-002,existence,a+d²b=hd⁴,"H(d²), H(h) sufficient",4.2,QH_R11_PROOFS.md#qh-002--equal-simple-sizes-plus-scalar-components
+QH-003,existence,sum 4^r_i=h16^r,mixed power-of-two simple sizes; H(h) sufficient,4.3,QH_R11_PROOFS.md#qh-003--different-power-of-two-simple-sizes
+QH-004,existence,a+4b=8h,all mixed partitions if H(h) exists,4.5,QH_R11_PROOFS.md#qh-004--all-mixed-partitions-of-total-dimension-8h
+QH-005,existence,a=2m−4b; m>=2b 2^b,fixed b with H(m) sufficient,4.7,QH_R11_PROOFS.md#qh-005--fixed-number-of-two-by-two-components
+QH-006,necessary conditions,"a,b>0",odd a<=3b+1; a=3 mod4 <=3b; a=2 mod4 <=3b+2,5.1,QH_R11_PROOFS.md#qh-006--integer-gram-bounds
+QH-007,nonexistence,b=1; positive odd a,also excludes a=2 mod4 greater than 2 by QH-006,6.2,QH_R11_PROOFS.md#qh-007--one-matrix-component-odd-scalar-counts-impossible
+QH-008,existence and exact minimum,"QH(2,1)",minimum mixed canonical-trace dimension exactly 6,6.3,QH_R11_PROOFS.md#qh-008--minimum-mixed-dimension-exactly-six
+QH-009,structural equivalence,b=1; a>0 multiple of 4,"Hall or two canonical intersection blocks; QH(8,1), QH(16,1) explicit",7.1,QH_R11_PROOFS.md#qh-009--structure-equivalence-when-b1-and-four-divides-a
+QH-010,identity,canonical trace finite direct sums,weighted Choi-block depolarization; no independent QMOA existence claim,8.1,QH_R11_PROOFS.md#qh-010--weighted-depolarization
