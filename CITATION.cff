@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite this living catalogue and the original source of any individual result."
+message: "Cite this living catalogue and the original source of any individual result. For the 1 January 2027 fixed research and atlas snapshot, cite the preferred citation below."
 title: "Hadamard Existence Atlas: Butson and Generalized Hadamard Matrices"
 type: dataset
 authors:
@@ -9,3 +9,16 @@ version: "0.1.0"
 date-released: 2026-12-24
 repository-code: "https://github.com/GeXi-hub/hadamard-existence-atlas"
 url: "https://gexi-hub.github.io/hadamard-existence-atlas/"
+preferred-citation:
+  type: dataset
+  title: "Butson and Generalized Hadamard Matrices: Existence, Constructions and Classification"
+  authors:
+    - family-names: Ge
+      given-names: Xi
+      orcid: "https://orcid.org/0009-0009-3316-5622"
+    - family-names: Tian
+      given-names: Zihong
+  version: "0.1.6"
+  date-released: 2027-01-01
+  doi: "10.5281/zenodo.25858629"
+  url: "https://doi.org/10.5281/zenodo.25858629"

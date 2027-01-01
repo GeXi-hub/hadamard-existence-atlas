@@ -1,10 +1,11 @@
 # Hadamard Existence Atlas
 
 
-**1 January 2027 — verified BSHM(400,190,10,−10):** [Complete proof, matrix, and verifier](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/556b29f15db33c48263a89269f7f702dee9b2261/BSHM400_EXISTENCE.md) · [BSHM atlas](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html#bshm400). The same explicit 400×400 matrix also verifies the complementary 210-row split. One grouped result, separate from ordinary BH/GH and CBH counts.
+**1 January 2027 — verified BSHM(400,190,10,−10):** [Complete proof, matrix, and verifier](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/556b29f15db33c48263a89269f7f702dee9b2261/BSHM400_EXISTENCE.md) · [BSHM atlas](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html#bshm400). The same explicit 400×400 matrix also verifies the complementary 210-row split. [Fixed archive V0.1.6](https://doi.org/10.5281/zenodo.25858629). One grouped result, separate from ordinary BH/GH and CBH counts.
 
 ## 1 January 2027 — ordinary BH nonexistence
 
+[Fixed archive V0.1.6](https://doi.org/10.5281/zenodo.25858629) ·
 [Complete proof and literature scope](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/BH_JAN01_PROOF.md) · [BH-064–067 grouped theorem register](JAN01_BH_RESULTS.csv) · [Five base-parameter records](JAN01_BH_POINTS.csv) · [Exact verification bundle](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/JAN01_BH_VERIFICATION.zip). The ordinary catalogue now has **7,790 distinct records**, including five additional phase-family base parameters. The unified two-prime-sum nonexistence theorem has an earlier overlapping range, retained under BH-020. The new results are ordinary (not necessarily circulant) BH statements. Scope is bounded by the stated hypotheses; no global-first claim or count of five independently novel theorems.
 
 
@@ -20,7 +21,7 @@
 
 **27 December BSHM section:** [balanced splittable Hadamard matrix proofs](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html), [result register](BSHM_RESULTS.csv), [105-row exact sign matrix](BSHM144_partial105.csv). Restricted model results are separate from the ordinary BH/GH and CBH counts; a later explicit [144×144 witness](BSHM144_full.csv) verifies both complementary splits (BSHM-009–010).
 
-**[Butson/GH December 28 fixed archive V0.1.5](https://doi.org/10.5281/zenodo.25692357)** · [All versions](https://doi.org/10.5281/zenodo.25599330)
+**[Butson/GH 1 January fixed archive V0.1.6](https://doi.org/10.5281/zenodo.25858629)** · [Previous V0.1.5](https://doi.org/10.5281/zenodo.25692357) · [Fixed research snapshot](https://github.com/GeXi-hub/butson-hadamard-existence-survey/tree/556b29f15db33c48263a89269f7f702dee9b2261) · [Fixed atlas snapshot](https://github.com/GeXi-hub/hadamard-existence-atlas/tree/432cc775288ea0036abadd02367d59d1d05bfe07) · [All versions](https://doi.org/10.5281/zenodo.25599330)
 
 **26 December circulant increment:** [order400 and square-boundary featured proof](https://gexi-hub.github.io/hadamard-existence-atlas/cbh-order400.html), supporting corrected verifier and phase-family records. Ordinary BH/GH catalog count is unchanged (7,440). CBH scope: 4,619 of 4,899 bounded phase-family rows excluded.
 
