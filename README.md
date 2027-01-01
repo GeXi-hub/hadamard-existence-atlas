@@ -1,10 +1,18 @@
 # Hadamard Existence Atlas
 
+
+**1 January 2027 — verified BSHM(400,190,10,−10):** [Complete proof, matrix, and verifier](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/556b29f15db33c48263a89269f7f702dee9b2261/BSHM400_EXISTENCE.md) · [BSHM atlas](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html#bshm400). The same explicit 400×400 matrix also verifies the complementary 210-row split. One grouped result, separate from ordinary BH/GH and CBH counts.
+
+## 1 January 2027 — ordinary BH nonexistence
+
+[Complete proof and literature scope](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/BH_JAN01_PROOF.md) · [BH-064–067 grouped theorem register](JAN01_BH_RESULTS.csv) · [Five base-parameter records](JAN01_BH_POINTS.csv) · [Exact verification bundle](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/JAN01_BH_VERIFICATION.zip). The ordinary catalogue now has **7,790 distinct records**, including five additional phase-family base parameters. The unified two-prime-sum nonexistence theorem has an earlier overlapping range, retained under BH-020. The new results are ordinary (not necessarily circulant) BH statements. Scope is bounded by the stated hypotheses; no global-first claim or count of five independently novel theorems.
+
+
 **28 December quantum Hadamard recovery:** [QH proof atlas](https://gexi-hub.github.io/hadamard-existence-atlas/quantum-hadamard.html) · [10 theorem records](QH_R11_RESULTS.csv). Mixed canonical-trace algebras, separate from ordinary BH/GH and BSHM.
 
 ## 28 December — R9 ordinary BH/GH index recovery
 
-[Proof and attribution audit](BH_R9_RECOVERED_PROOF.md) · [345 BH updates](BH_R9_RECOVERED_POINTS.csv) · [Exact verifier](verify_BH_R9_recovered.py) · [Replay log](BH_R9_RECOVERED_RECHECK.log). Recovered 337 previously unindexed nonexistence pairs and four historical GH/BH constructions; corrected BH(116,355) to nonexistence and BH(25,14), BH(49,10), BH(49,15) to existence by earlier literature. The ordinary atlas now has 7,785 distinct BH/GH records (345 additions, including four separately indexed GH records; four status corrections). Historical verified results, external deductions and direct external coverage are separately attributed. No new DOI, no claim of 345 independent discoveries.
+[Proof and attribution audit](BH_R9_RECOVERED_PROOF.md) · [345 BH updates](BH_R9_RECOVERED_POINTS.csv) · [Exact verifier](verify_BH_R9_recovered.py) · [Replay log](BH_R9_RECOVERED_RECHECK.log). Recovered 337 previously unindexed nonexistence pairs and four historical GH/BH constructions; corrected BH(116,355) to nonexistence and BH(25,14), BH(49,10), BH(49,15) to existence by earlier literature. The 28 December snapshot had 7,785 distinct BH/GH records (345 additions, including four separately indexed GH records; four status corrections). Historical verified results, external deductions and direct external coverage are separately attributed. No new DOI, no claim of 345 independent discoveries.
 
 **27 December BH-058:** [Order-79 higher-phase proof](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/4d475f0b4c9f1461cf171e388ea055f394161a37/BH79_ALL_POWERS.md), [theorem register](DEC27_BH_RESULTS.csv): unrestricted BH(79,13^a11^b) nonexistence for all a,b≥1. Extends earlier b=1 range; no additional square-free point.
 

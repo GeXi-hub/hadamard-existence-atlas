@@ -1,0 +1,6 @@
+n,phase,conclusion,p,q,s,method,coverage_status,notes,result_id
+25,21,nonexistence,7,3,6,Eisenstein-mod-p2,priority_candidate_not_global_first,"Proof for BH(25,3*7^a) for every a>=1; exact arithmetic check",BH-065
+31,39,nonexistence,13,3,6,exact-cover,priority_candidate_not_global_first,"Proof for BH(31,3*13^a) for every a>=1; 32328 candidates",BH-066
+40,39,nonexistence,13,3,9,Eisenstein-mod-p2,priority_candidate_not_global_first,"Proof for BH(40,3*13^a) for every a>=1; exact arithmetic check",BH-065
+55,91,nonexistence,13,7,6,rectangle-integer-certificate,priority_candidate_not_global_first,"Proof for BH(55,7*13^a) for every a>=1; 545 exact records",BH-067
+68,87,nonexistence,29,3,13,Eisenstein-mod-p2,priority_candidate_not_global_first,"Proof for BH(68,3*29^a) for every a>=1; all 68 cases excluded",BH-065

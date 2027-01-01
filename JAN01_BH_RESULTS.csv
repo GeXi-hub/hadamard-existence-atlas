@@ -1,0 +1,5 @@
+id,category,hypotheses,conclusion,scope,proof
+BH-064,nonexistence,"u and v distinct primes; a,b positive integers","BH(u+v,u^a*v^b) does not exist","Unified proof; incremental smaller-prime 2 and 3 scope only; BH-020 and classical cases retained",BH_JAN01_PROOF.md
+BH-065,nonexistence,"a>=1; orders 25,40,68","No BH(25,3*7^a), BH(40,3*13^a), BH(68,3*29^a)","Ordinary matrices; exact Eisenstein mod-p^2 congruences; bounded priority check",BH_JAN01_PROOF.md
+BH-066,nonexistence,a>=1,"No BH(31,3*13^a)","Ordinary matrices; exact projection cover search; bounded priority check",BH_JAN01_PROOF.md
+BH-067,nonexistence,a>=1,"No BH(55,7*13^a)","Ordinary matrices; integer rectangle certificate; bounded priority check",BH_JAN01_PROOF.md

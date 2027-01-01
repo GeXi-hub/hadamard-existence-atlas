@@ -231,6 +231,14 @@ for a in csv.DictReader((P/'BH_R9_RECOVERED_POINTS.csv').open()):
   r=add('GH',n,k,'exists',a['method'],'GEXI-BH-R9','Same recovered construction as corresponding prime-phase BH; priority pending.')
   r['research_record']='R9 recovery — priority pending'
 
+# 1 January 2027: verified ordinary BH phase families, separate BSHM register.
+S['GEXI-BH-JAN01']=('Xi Ge and Zihong Tian, 1 January 2027 ordinary Butson phase-family increment','https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/main/BH_JAN01_PROOF.md')
+for a in csv.DictReader((P/'JAN01_BH_POINTS.csv').open()):
+ n,k,p,q,s=map(int,[a['n'],a['phase'],a['p'],a['q'],a['s']])
+ assert n==p+s*q and k==p*q
+ assert ('BH',n,k) not in rec, ('Existing entry',n,k)
+ r=add('BH',n,k,'nonexistence','Dated exact ordinary BH theorem: '+a['method'],'GEXI-BH-JAN01',a['notes']+'. Bounded priority screening, not a global-first assertion.')
+ r['research_record']=a['result_id']
 out=sorted(rec.values(),key=lambda r:(r['kind'],r['order'],r['parameter']))
 assert all(r['source'] in S for r in out if r['status']!='not-reviewed')
 assert all(r['order']%r['parameter']==0 for r in out if r['kind']=='GH' and r['status']=='exists')
@@ -243,7 +251,7 @@ assert row('BH',16,15)['status']=='nonexistence'
 assert row('BH',12,4)['status']=='exists'
 with (P/'catalog.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=out[0].keys());w.writeheader();w.writerows(out)
-(P/'catalog.json').write_text(json.dumps({'last_checked':'2026-12-28','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
+(P/'catalog.json').write_text(json.dumps({'last_checked':'2027-01-01','sources':{k:{'name':v[0],'url':v[1]} for k,v in S.items()},'records':out},ensure_ascii=False,separators=(',',':')))
 from collections import Counter
 print('Total rows',len(out),Counter(r['status'] for r in out));print('BH grid',Counter(r['status'] for r in out if r['kind']=='BH' and r['order']<=150 and r['parameter']<=17));print('GH historical grid',Counter(r['status'] for r in out if r['kind']=='GH' and r['order']<=100))
 print('Recent BH source open:',[(r['order'],r['parameter']) for r in out if r['kind']=='BH' and r['status']=='open-recent'])
