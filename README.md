@@ -1,5 +1,14 @@
 # Hadamard Existence Atlas
 
+## 2 January 2027 — supplementary archive crosswalk
+
+- **BH(30,26) scoped equivalence classification.** The prescribed order-30 two-circulant construction with its specified border completion yields 4,056 matrices from 24 normalized function pairs. They fall into exactly 1,040 equivalence classes under the stated monomial equivalence. Thus there are at least 1,040 BH(30,26) equivalence classes overall; this is not a classification of every BH(30,26) matrix. [Concept DOI](https://doi.org/10.5281/zenodo.25889108) · [Fixed supplementary archive](https://doi.org/10.5281/zenodo.25889109) · [Featured classification](https://gexi-hub.github.io/hadamard-existence-atlas/bh30-26.html#classification-1040) · [Public English preprint](https://gexi-hub.github.io/preprints/xg-2026-002/).
+- **Ordinary BH nonexistence supplement.** The English BH nonexistence supplement contains a 4,727-parameter index, proofs, fixed input data and exact verification material. Index entries are not independent theorem counts, and may overlap the atlas. [Concept DOI](https://doi.org/10.5281/zenodo.25866483) · [Fixed supplementary archive](https://doi.org/10.5281/zenodo.25870318) · [Public English preprint](https://gexi-hub.github.io/preprints/xg-2027-001/).
+- **Circulant BH supplement.** The circulant supplement contains the already indexed 4,900 bounded phase families (4,620 excluded; 280 unclassified), and 55 prime-support pairs in the order-400 analysis. These data are not additional BH/GH parameter records or a global classification. [Concept DOI](https://doi.org/10.5281/zenodo.25891323) · [Fixed supplementary archive](https://doi.org/10.5281/zenodo.25891324) · [Existing bounded table](CBH_II_Parameters_R6.csv) · [Existing prime-support pairs](CBH_II_Pairs_R6.csv).
+
+[See the live dated supplement section](https://gexi-hub.github.io/hadamard-existence-atlas/#supplements-2027-01-02). The ordinary catalogue remains **7,790 distinct BH/GH records**. No historical record, DOI, CSV or classification dataset was replaced. This update connects already public evidence; it is not a claim of new independent discoveries.
+
+
 
 **1 January 2027 — verified BSHM(400,190,10,−10):** [Complete proof, matrix, and verifier](https://github.com/GeXi-hub/butson-hadamard-existence-survey/blob/556b29f15db33c48263a89269f7f702dee9b2261/BSHM400_EXISTENCE.md) · [BSHM atlas](https://gexi-hub.github.io/hadamard-existence-atlas/bshm.html#bshm400). The same explicit 400×400 matrix also verifies the complementary 210-row split. [Fixed archive V0.1.6](https://doi.org/10.5281/zenodo.25858629). One grouped result, separate from ordinary BH/GH and CBH counts.
 
